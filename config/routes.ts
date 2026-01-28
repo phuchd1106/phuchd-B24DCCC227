@@ -36,6 +36,16 @@
 		component: './RandomUser',
 		icon: 'ArrowsAltOutlined',
 	},
+	{
+		path: '/bai1',
+		name: 'Bài 1',
+		component: './Bai1',
+	},
+	{
+		path: '/bai2',
+		name: 'Bài 2',
+		component: './Bai2',
+	},
 
 	// DANH MUC HE THONG
 	// {
